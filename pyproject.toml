@@ -24,7 +24,7 @@ dependencies = [
     "numpy==2.3.5", # pin to avoid a conflict between numpy 2.4 and ramanspy.
     "pandas==2.3.2",
     "plotly==6.3.0",
-    "pytest==8.4.2",
+    "pytest==9.0.3",
     "python-dotenv==1.0.0",
     "pyyaml==6.0.3",
     "ramanspy==0.2.10",
